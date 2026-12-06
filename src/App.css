@@ -1,24 +1,96 @@
 
-.weather-page {
-  min-height: 100vh;
-  background-color: #f5f8fc;
+* {
+    box-sizing: border-box;
 }
 
-.weather-card {
-  border: none;
-  border-radius: 15px;
-  transition: transform 0.2s ease;
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #222;
 }
 
-.weather-card:hover {
-  transform: translateY(-5px);
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
 }
 
-.weather-icon {
-  font-size: 45px;
+h1 {
+    text-align: center;
+    color: #1d3557;
 }
 
-.card-title {
-  color: #555;
-  font-weight: 600;
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.form-box {
+    margin-bottom: 35px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+form button {
+    background: #1d3557;
+}
+
+.cancel-btn {
+    background: #777;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 13px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #1d3557;
+    color: white;
+}
+
+.edit-btn {
+    background: #e9a23b;
+    margin-right: 5px;
+}
+
+.delete-btn {
+    background: #dc3545;
+}
+
+.error {
+    color: #dc3545;
+    background: #fff0f0;
+    padding: 10px;
+    border-radius: 5px;
 }

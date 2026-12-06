@@ -1,0 +1,12 @@
+Task: Develop a simple Book Management System using React, ASP.NET Core Web API, Entity Framework Core and SQL Server.
+
+Your application should perform the following CRUD operations:
+1. Add Book: Add a new book.
+2. View Books: Display all books.
+3. Update Book: Edit an existing book's details.
+4. Delete Book: Delete a book.
+Book Details:
+- Book ID
+- Book Title
+- Author Name
+- Category
